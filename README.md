@@ -1,7 +1,7 @@
 <h1 align="left">Hey there, I'm Washington Matheus</h1>
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=false&vCenter=true&width=435&lines=Programming+student+💻;Exploring+new+tech+areas+🔍;Learning+something+new+every+day+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=00CFFF&vCenter=true&width=435&lines=Programming+student+%F0%9F%92%BB;Exploring+new+tech+areas+%F0%9F%94%8D;Learning+something+new+every+day+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 ---
